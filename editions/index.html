@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corvus Voodoo - Editions</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 id="pageTitle">&ltCORVUS VOODOO&gt</h1>
+  
+
+  <button id="menuBtn">&ltMENU&gt</button>
+
+  <div id="navbar">
+    <a href="https://mediaproject.website/" class="nav-item" style="background-image: url('bg1.jpg');">Home</a>
+    <a href="https://mediaproject.website/editions" class="nav-item" style="background-image: url('bg2.jpg');">Editions</a>
+    <a href="https://mediaproject.website/about" class="nav-item" style="background-image: url('bg3.jpg');">About</a>
+    <a href="https://mediaproject.website/subscribe" class="nav-item" style="background-image: url('bg4.jpg');">Subscribe</a>
+  </div>
+    
+<section id="editionsGallery">
+  <h2>Magazine Editions</h2>
+  <div class="gallery-wrapper">
+<div class="edition">
+  <img src="edition15.png" alt="Edition 15 Cover">
+  <p>March 2026</p>
+</div>
+<div class="edition">
+  <img src="edition14.png" alt="Edition 14 Cover">
+  <p>February 2026</p>
+</div>
+<div class="edition">
+  <img src="edition13.png" alt="Edition 13 Cover">
+  <p>January 2026</p>
+</div>
+<div class="edition">
+  <img src="edition12.png" alt="Edition 12 Cover">
+  <p>December 2025</p>
+</div>
+<div class="edition">
+  <img src="edition11.png" alt="Edition 11 Cover">
+  <p>November 2025</p>
+</div>
+<div class="edition">
+  <img src="edition10.png" alt="Edition 10 Cover">
+  <p>October 2025</p>
+</div>
+<div class="edition">
+  <img src="edition9.png" alt="Edition 9 Cover">
+  <p>September 2025</p>
+</div>
+<div class="edition">
+  <img src="edition8.png" alt="Edition 8 Cover">
+  <p>August 2025</p>
+</div>
+<div class="edition">
+  <img src="edition7.png" alt="Edition 7 Cover">
+  <p>July 2025</p>
+</div>
+<div class="edition">
+  <img src="edition6.png" alt="Edition 6 Cover">
+  <p>June 2025</p>
+</div>
+<div class="edition">
+  <img src="edition5.png" alt="Edition 5 Cover">
+  <p>May 2025</p>
+</div>
+<div class="edition">
+  <img src="edition4.png" alt="Edition 4 Cover">
+  <p>April 2025</p>
+</div>
+<div class="edition">
+  <img src="edition3.png" alt="Edition 3 Cover">
+  <p>March 2025</p>
+</div>
+<div class="edition">
+  <img src="edition2.png" alt="Edition 2 Cover">
+  <p>February 2025</p>
+</div>
+<div class="edition">
+  <img src="edition1.png" alt="Edition 1 Cover">
+  <p>January 2025</p>
+</div>
+
+  </div>
+</section>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const menuBtn = document.getElementById('menuBtn');
+
+    menuBtn.addEventListener('click', () => {
+      if (navbar.style.width === '250px') {
+        navbar.style.width = '0';
+      } else {
+        navbar.style.width = '250px';
+      }
+    });
+  </script>
+ 
+    
+    
+<footer id="pageFooter">
+  © 2026 Condé Nast. All rights reserved.
+
+
+  <div id="newsletter">
+    <input type="email" id="emailInput" placeholder="Enter your email">
+    <button id="subscribeBtn">Subscribe to our newsletter</button>
+    <p id="confirmationMsg" style="display:none;">You've signed up!</p>
+  </div>
+</footer>
+
+    
+<script>
+const subscribeBtn = document.getElementById('subscribeBtn');
+const emailInput = document.getElementById('emailInput');
+
+subscribeBtn.addEventListener('click', () => {
+  const email = emailInput.value;
+  if (email) {
+    emailInput.value = "You've joined the flock!";  
+    emailInput.disabled = true;            
+  } else {
+    alert('Please enter a valid email');
+  }
+});
+</script>
+    
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const editions = document.querySelectorAll('.edition');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  editions.forEach(el => observer.observe(el));
+});
+</script>
+    
+</body>
+
+</html>
