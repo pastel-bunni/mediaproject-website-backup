@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corvus Voodoo - Subscribe</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 id="pageTitle">&ltCORVUS VOODOO&gt</h1>
+  
+  
+  <!-- Toggle menu button -->
+  <button id="menuBtn">&ltMENU&gt</button>
+
+  <!-- Navbar -->
+  <div id="navbar">
+    <a href="https://mediaproject.website/" class="nav-item" style="background-image: url('bg1.jpg');">Home</a>
+    <a href="https://mediaproject.website/editions" class="nav-item" style="background-image: url('bg2.jpg');">Editions</a>
+    <a href="https://mediaproject.website/about" class="nav-item" style="background-image: url('bg3.jpg');">About</a>
+    <a href="https://mediaproject.website/subscribe" class="nav-item" style="background-image: url('bg4.jpg');">Subscribe</a>
+  </div>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const menuBtn = document.getElementById('menuBtn');
+
+    menuBtn.addEventListener('click', () => {
+      if (navbar.style.width === '250px') {
+        navbar.style.width = '0';
+      } else {
+        navbar.style.width = '250px';
+      }
+    });
+  </script>
+ 
+<section id="subscribeSection">
+  <h2>Subscribe to Corvus Voodoo</h2>
+  <p>Get every edition delivered to your door. Fill out your details below to start your subscription.</p>
+
+  <form id="subscriptionForm">
+    <!-- Email -->
+    <label for="emailInput">Email</label>
+    <input type="email" id="emailInput" placeholder="you@example.com" required>
+
+    <!-- Card -->
+    <label for="cardInput">Card Number</label>
+    <input type="text" id="cardInput" placeholder="1234 5678 9012 3456" required maxlength="19">
+
+    <label for="expiryInput">Expiry Date</label>
+    <input type="text" id="expiryInput" placeholder="MM/YY" required maxlength="5">
+
+    <label for="cvcInput">CVC</label>
+    <input type="text" id="cvcInput" placeholder="123" required maxlength="3">
+
+    <!-- Address -->
+    <label for="addressInput">Address</label>
+    <input type="text" id="addressInput" placeholder="123 Dark St, Gothville" required>
+
+    <button type="submit">Subscribe Now</button>
+  </form>
+
+  <p id="confirmationMsg" style="display:none; color: lightgreen; margin-top: 20px;">Thank you! Your subscription is complete.</p>
+</section>
+
+<script>
+  const form = document.getElementById('subscriptionForm');
+  const confirmationMsg = document.getElementById('confirmationMsg');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault(); // prevent actual form submission
+    confirmationMsg.style.display = "block";
+    form.reset();
+  });
+</script>
+    
+    
+<footer id="pageFooter">
+  © 2026 Condé Nast. All rights reserved.
+
+  <!-- Newsletter sign-up -->
+  <div id="newsletter">
+    <input type="email" id="emailInput" placeholder="Enter your email">
+    <button id="subscribeBtn">Subscribe to our news letter</button>
+    <p id="confirmationMsg" style="display:none;">You've joined the flock!</p>
+  </div>
+</footer>
+
+    
+<script>
+const subscribeBtn = document.getElementById('subscribeBtn');
+const emailInput = document.getElementById('emailInput');
+
+subscribeBtn.addEventListener('click', () => {
+  const email = emailInput.value;
+  if (email) {
+    emailInput.value = "You've joined the flock!";  // show text inside the box
+    emailInput.disabled = true;               // optional: prevent further typing
+  } else {
+    alert('Please enter a valid email');
+  }
+});
+</script>
+    
+</body>
+
+</html>
