@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corvus Voodoo - Home</title>
+  <link rel="icon" href="/favicon.png?v=2" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 id="pageTitle">&ltCORVUS VOODOO&gt</h1>
+  
+  
+ 
+  <button id="menuBtn">&ltMENU&gt</button>
+
+ 
+  <div id="navbar">
+    <a href="https://mediaproject.website/" class="nav-item" style="background-image: url('bg1.jpg');">Home</a>
+    <a href="https://mediaproject.website/about" class="nav-item" style="background-image: url('bg3.jpg');">About</a>
+  </div>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const menuBtn = document.getElementById('menuBtn');
+
+    menuBtn.addEventListener('click', () => {
+      if (navbar.style.width === '250px') {
+        navbar.style.width = '0';
+      } else {
+        navbar.style.width = '250px';
+      }
+    });
+  </script>
+    
+    
+      <br>
+      <br>
+
+  <h2> Upcoming releases </h2>
+    <section id="featuredCovers">
+    <div class="cover">
+    <img src="cover1.png" alt="April 2026 Cover">
+    <p>April 2026</p>
+  </div>
+  <div class="cover">
+    <img src="cover-2-2.png" alt="May 2026 Cover">
+    <p>May 2026</p>
+  </div>
+    </section>
+    <br>
+    <br>
+  <h2> Contents</h2>
+        <section id="featuredCovers">
+    <div class="cover">
+    <img src="contents1.png" alt="April 2026 Cover">
+    <p>April 2026</p>
+  </div>
+  <div class="cover1">
+    <img src="cover2.png" alt="May 2026 Cover">
+    <p12>May 2026</p12>
+  </div>
+    </section>
+    
+    
+<section id="featuredVideo">
+  <h2>Exclusive Preview</h2>
+  <div class="video-wrapper">
+    <video id="myVideo" muted>
+      <source src="preview.mp4" type="video/mp4">
+    </video>
+    <div class="play-btn">&#9658;</div>
+  </div>
+</section>
+     
+<script>
+const video = document.getElementById('myVideo');
+const playBtn = document.querySelector('.play-btn');
+
+playBtn.addEventListener('click', () => {
+  video.play();
+  playBtn.style.display = 'none';
+});
+</script>
+        
+<section id="subscribeSection">
+  <h2>Subscribe to Corvus Voodoo</h2>
+  <p>Get every edition delivered to your door. Fill out your details below to start your subscription.</p>
+
+  <form id="subscriptionForm">
+
+    <label for="emailInput">Email</label>
+    <input type="email" id="emailInput" placeholder="you@example.com" required>
+    
+    <label for="nameInput">Cardholder Name</label>
+    <input type="text" id="nameInput" placeholder="John Doe" required>
+
+
+    <label for="cardInput">Card Number</label>
+    <input type="text" id="cardInput" placeholder="1234 5678 9012 3456" required maxlength="19">
+
+    <label for="expiryInput">Expiry Date</label>
+    <input type="text" id="expiryInput" placeholder="MM/YY" required maxlength="5">
+
+    <label for="cvcInput">CVC</label>
+    <input type="text" id="cvcInput" placeholder="123" required maxlength="3">
+
+
+    <label for="addressInput">Address</label>
+    <input type="text" id="addressInput" placeholder="123 Dark St, Gothville" required>
+
+    <button type="submit">Subscribe Now</button>
+  </form>
+
+  <p id="confirmationMsg" style="display:none; color: lightgreen; margin-top: 20px;">Thank you! Your subscription is complete.</p>
+</section>
+
+<script>
+  const form = document.getElementById('subscriptionForm');
+  const confirmationMsg = document.getElementById('confirmationMsg');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault(); // prevent actual form submission
+    confirmationMsg.style.display = "block";
+    form.reset();
+  });
+</script>
+    
+      
+      
+<footer id="pageFooter">
+  © 2026 Condé Nast. All rights reserved.
+
+ 
+  <div id="newsletter">
+    <input type="email" id="emailInput" placeholder="Enter your email">
+    <button id="subscribeBtn">Subscribe to our news letter</button>
+    <p id="confirmationMsg" style="display:none;">You've joined the flock!</p>
+  </div>
+</footer>
+
+    
+<script>
+const subscribeBtn = document.getElementById('subscribeBtn');
+const emailInput = document.getElementById('emailInput');
+
+subscribeBtn.addEventListener('click', () => {
+  const email = emailInput.value;
+  if (email) {
+    emailInput.value = "You've joined the flock!";
+    emailInput.disabled = true;             
+  } else {
+    alert('Please enter a valid email');
+  }
+});
+</script>
+    
+</body>
+
+</html>
