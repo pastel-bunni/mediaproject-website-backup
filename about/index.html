@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corvus Voodoo - About</title>
+  <link rel="icon" href="/favicon.png?v=2" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 id="pageTitle">&ltCORVUS VOODOO&gt</h1>
+  
+  
+ 
+  <button id="menuBtn">&ltMENU&gt</button>
+
+   
+  <div id="navbar">
+    <a href="https://mediaproject.website/" class="nav-item" style="background-image: url('bg1.jpg');">Home</a>
+    <a href="https://mediaproject.website/about" class="nav-item" style="background-image: url('bg3.jpg');">About</a>
+  </div>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const menuBtn = document.getElementById('menuBtn');
+
+    menuBtn.addEventListener('click', () => {
+      if (navbar.style.width === '250px') {
+        navbar.style.width = '0';
+      } else {
+        navbar.style.width = '250px';
+      }
+    });
+  </script>
+  
+    
+  <section id="aboutSection">
+  <h2>About Us</h2>
+  <p>
+    Corvus Voodoo is a bold and independent publication under the Condé Nast umbrella, designed for those who are attracted to the darker side of the culture, which brings together goth, alternative, and emo aesthetics with the world of modern storytelling.
+  </p>
+
+  <p>
+We are interested in fashion, music, art, and identity through the prism of
+    celebrating individuality and self-expression, and subversive style.
+    Underground and emerging perspectives are what we're all about: challenging the
+    status quo and what it means to belong.
+  </p>
+
+  <p>
+Our pages are for those who find beauty in the unconventional, those who embrace mood, atmosphere, and authenticity over trends. Whether it’s a deep dive into alternative culture, a visual editorial, or a look at emerging creatives, Corvus Voodoo is a space where darkness isn't hidden, it’s celebrated.
+  </p>
+
+  <p>This is more than a magazine. It’s a statement.</p>
+    
+    
+    
+ <h2>
+   
+ </h2>
+</section>
+    <br>
+    <br>
+    
+    
+ <section id="editorSection">
+  <div class="subscribe-box">
+    <h2>Why Subscribe</h2>
+    <ul>
+      <li>Exclusive access to all issues</li>
+      <li>Behind the scenes content</li>
+      <li>Special gifts & merchandise</li>
+      <li>Up to date news about all your favourite artists and bands</li>
+      <li> All for the low price of £9,99 per month</li>
+    </ul>
+  </div>
+    <div class="editor-box">
+    <div class="editor-text">
+      <h2>A message from the Editor</h2>
+      <p>
+"This magazine was created because of the need for something louder, darker, and more honest than what’s currently being presented elsewhere. Too much of what’s published is safe and has lost all edge because it’s been so polished. We want to create a space that doesn’t smooth things over.
+</p>
+<p>
+You’ll find here work that’s embracing of feeling: chaos, beauty, rage, obsession – whatever that might be. We’re attracted to voices that don’t necessarily fit anywhere else, images that are uncomfortable in the best way possible, and concepts that don’t ask for permission to exist. We’re not interested in perfection here. We’re interested in presence.
+</p>
+      <p>
+We’re not making this for everyone. We’re making this for people who already get it – for people who see themselves in all the spaces in between and all the shadows."</p>
+      </p>
+      <p>- the Anonymous Editor</p>
+    </div>
+    <img src="editor-portrait.jpg" alt="Editor Portrait" class="editor-portrait">
+  </div>
+    <div class="upcoming-box">
+    <h2>Upcoming Articles</h2>
+    <ul>
+      <p>Some of our upcoming exclusive featured articles include the following:</p>
+      <li>An exclusive 1 to 1 interview with lead singer Jack from the hit metal band Elderly Orphan.</li>
+      <li>An interview with a famous fashion designer</li>
+      <li>How to claim your exclusive merchandise including t shirts, posters, and tote bags (see below) if you were one of our early subscribers.</li>
+    </ul>
+  </div>
+</section>
+    
+    
+<footer id="pageFooter">
+  © 2026 Condé Nast. All rights reserved.
+
+  
+  <div id="newsletter">
+    <input type="email" id="emailInput" placeholder="Enter your email">
+    <button id="subscribeBtn">Subscribe to our news letter</button>
+    <p id="confirmationMsg" style="display:none;">You've joined the flock!</p>
+  </div>
+</footer>
+
+    
+<script>
+const subscribeBtn = document.getElementById('subscribeBtn');
+const emailInput = document.getElementById('emailInput');
+
+subscribeBtn.addEventListener('click', () => {
+  const email = emailInput.value;
+  if (email) {
+    emailInput.value = "You've joined the flock!";   
+    emailInput.disabled = true;                
+  } else {
+    alert('Please enter a valid email');
+  }
+});
+</script>
+    
+</body>
+
+</html>
